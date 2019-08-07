@@ -1,6 +1,14 @@
 # Preparing the Host in Debian 
 In this Page:
-* 
+* [Installing Python Libraries](https://github.com/nkd071819/Cuckoo-V2/wiki/Preparing-the-Host#installing-python-libraries)
+* [Install MongoDB](https://github.com/nkd071819/Cuckoo-V2/wiki/Preparing-the-Host#install-mongodb)
+* [Install PostgreSQL](https://github.com/nkd071819/Cuckoo-V2/wiki/Preparing-the-Host#install-postgresql)
+* [Install Pydeep](https://github.com/nkd071819/Cuckoo-V2/wiki/Preparing-the-Host#install-pydeep)
+
+
+
+
+
 ## Installing Python Libraries
 Note: Cuckoo only fully supports **Python 2.7** at the time of this writing.
 
@@ -53,7 +61,7 @@ _The command above should give a result looking like this (without _ NOT CODE!_)
     _ NOT CODE!_
 
 ## Install Virtual Box
-VirtualBox was already installed, so I skipped the VM install process.
+Virtual Box was already installed, so I skipped the VM install process.
 
 _Note: Cuckoo only works with Virtual Box Edtions up to 5.2._
 
@@ -110,8 +118,8 @@ _If the last command gives you a failure, try the following:_
 ## Install guacd
     $ sudo apt install libguac-client-rdp0 libguac-client-vnc0 libguac-client-ssh0 guacd
 
-## Install VirtualBox Extension Pack
-The VirtualBox Extension Pack must also be installed to take advantage of the Cuckoo Control functionality exposed by Guacamole (guacd). Also, Cuckoo only works with Virtual Box Edtions up to 5.2.
+## Install Virtual Box Extension Pack
+The Virtual Box Extension Pack must also be installed to take advantage of the Cuckoo Control functionality exposed by Guacamole (guacd). Also, Cuckoo only works with Virtual Box Edtions up to 5.2.
 
     $ cd /tmp
     $ wget https://download.virtualbox.org/virtualbox/5.2.22/Oracle_VM_VirtualBox_Extension_Pack-5.2.22.vbox-extpack
