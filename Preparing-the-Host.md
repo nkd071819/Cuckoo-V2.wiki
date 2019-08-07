@@ -1,26 +1,26 @@
-# Step 1: Preparing the Host
-## 1. Installing Python Libraries
-
+# Preparing the Host in Debian 
+In this Page:
+* 
+## Installing Python Libraries
 Note: Cuckoo only fully supports **Python 2.7** at the time of this writing.
 
-***
 The following software packages from the apt repositories are required to get Cuckoo to install and run properly:
 
      $ sudo apt-get install python python-pip python-dev libffi-dev libssl-dev
      $ sudo apt-get install python-virtualenv python-setuptools
      $ sudo apt-get install libjpeg-dev zlib1g-dev swig
 
-### Install MongoDB
+## Install MongoDB
 In order to use the Django-based Web Interface, MongoDB is required  
 
     $ sudo apt-get install mongodb
 
-### Install PostgreSQL
+## Install PostgreSQL
 In order to use PostgreSQL as database (our recommendation), PostgreSQL will have to be installed as well:
 
     $ sudo apt-get install postgresql libpq-dev
 
-### Install Pydeep
+## Install Pydeep
 First install Ssdeep:
 
     $ wget http://sourceforge.net/projects/ssdeep/files/ssdeep-2.13/ssdeep-2.13.tar.gz/download -O ssdeep-2.13.tar.gz
