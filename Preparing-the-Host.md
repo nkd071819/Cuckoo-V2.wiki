@@ -1,4 +1,4 @@
-# Preparing the Host - Debian
+# Step 1: Preparing the Host
 ## 1. Installing Python Libraries
 
 Note: Cuckoo only fully supports **Python 2.7** at the time of this writing.
