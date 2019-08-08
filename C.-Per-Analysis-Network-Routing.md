@@ -1,7 +1,6 @@
 ## Simple Global Routing
-You may have to change `eth0` in the code below to `ensXX`!
 
-    $ sudo iptables -t nat -A POSTROUTING -o eth0 -s 192.168.56.0/24 -j MASQUERADE
+    $ sudo iptables -t nat -A POSTROUTING -o ens192 -s 192.168.56.0/24 -j MASQUERADE
     $ sudo iptables -P FORWARD DROP
     $ sudo iptables -A FORWARD -m state --state RELATED,ESTABLISHED -j ACCEPT
     $ sudo iptables -A FORWARD -s 192.168.56.0/24 -j ACCEPT
@@ -37,7 +36,11 @@ To configure `iproute2 `with `eth0 `we’re going to open the `/etc/iproute2/rt_
     # local
     #
 
-Now roll a random number that is not yet present in this file with your dice of choice and use it to craft a new line at the end of the file. As an example, registering `eth0` with `iproute2` could look as follows:
+To open the file for editing:
+
+    sudo vi /etc/iproute2/rt_tables
+
+Now add the last line as seen below 
 
     #
     # reserved values
@@ -50,7 +53,9 @@ Now roll a random number that is not yet present in this file with your dice of 
     # local
     #
     
-    400     eth0
+    400     ens192
+
+Type `:wq` to save and exit.
 
 And that’s really all there is to it. You will have to do this for **each network interface** you intend to use for network routing.
 
