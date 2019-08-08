@@ -84,7 +84,11 @@ Make sure you have setcap in case you don't already:
 
 Verification for tcdump on Cuckoo documentation did not work for me, but it was:
 
-    $ getcap /usr/sbin/tcpdump
+    $ sudo getcap /usr/sbin/tcpdump
+
+
+RESULT:
+
     /usr/sbin/tcpdump = cap_net_admin,cap_net_raw+eip
 
 ## Install Git
