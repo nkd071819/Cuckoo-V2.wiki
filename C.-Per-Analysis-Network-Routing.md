@@ -1,5 +1,6 @@
 ## Simple Global Routing
 You may have to change `eth0` in the code below to `ensXX`!
+
     $ sudo iptables -t nat -A POSTROUTING -o eth0 -s 192.168.56.0/24 -j MASQUERADE
     $ sudo iptables -P FORWARD DROP
     $ sudo iptables -A FORWARD -m state --state RELATED,ESTABLISHED -j ACCEPT
