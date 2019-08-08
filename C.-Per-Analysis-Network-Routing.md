@@ -16,14 +16,10 @@ Iptables rules are not persistent between reboots, so if want to keep them you s
 https://cuckoo.sh/docs/installation/host/routing.html
 
 
-Both global routing and per-analysis routing require ip forwarding to be enabled:
-
-    $ echo 1 | sudo tee -a /proc/sys/net/ipv4/ip_forward $ sudo sysctl -w net.ipv4.ip_forward=1
-
 ## Configuring iproute2
 For Linux kernel TCP/IP source routing reasons it is required to register each of the network interfaces that we use with `iproute2`. This is trivial, but necessary.
 
-To configure `iproute2 `with `eth0 `we’re going to open the `/etc/iproute2/rt_tables` file which will look roughly as follows:
+To configure `iproute2` with `ens192` we’re going to open the `/etc/iproute2/rt_tables` file which will look roughly as follows:
 
     #
     # reserved values
